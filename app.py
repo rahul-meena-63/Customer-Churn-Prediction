@@ -305,7 +305,7 @@ if menu == "📊 Executive Dashboard":
                     names='churn', 
                     title="Stayed (No Churn) vs. Left (Churned)",
                     color='churn',
-                    color_discrete_map={'No': '#10B981', 'Yes': '#EF4444'},
+                    color_discrete_map={'No': '#7DD3FC', 'Yes': '#A78BFA'},
                     hole=0.4
                 )
                 fig_pie.update_layout(
