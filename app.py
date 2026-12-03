@@ -331,7 +331,7 @@ if menu == "📊 Executive Dashboard":
                     barmode='group',
                     title='Churn Percentage within Contract Lengths',
                     labels={'percentage': 'Percentage (%)', 'contract': 'Contract Type', 'churn': 'Churn Status'},
-                    color_discrete_map={'No': '#10B981', 'Yes': '#EF4444'}
+                    color_discrete_map={'No': '#7DD3FC', 'Yes': '#A78BFA'}
                 )
                 fig_contract.update_layout(
                     paper_bgcolor='rgba(0,0,0,0)',
@@ -355,7 +355,7 @@ if menu == "📊 Executive Dashboard":
                     marginal='box',
                     title='Tenure Distribution (Months)',
                     labels={'tenure': 'Tenure (Months)', 'count': 'Number of Customers', 'churn': 'Churn Status'},
-                    color_discrete_map={'No': '#10B981', 'Yes': '#EF4444'},
+                    color_discrete_map={'No': '#7DD3FC', 'Yes': '#A78BFA'},
                     barmode='overlay',
                     opacity=0.6
                 )
@@ -382,7 +382,7 @@ if menu == "📊 Executive Dashboard":
                     barmode='group',
                     title='Churn Percentage by Payment Category',
                     labels={'percentage': 'Percentage (%)', 'payment_method': 'Payment Method', 'churn': 'Churn Status'},
-                    color_discrete_map={'No': '#10B981', 'Yes': '#EF4444'},
+                    color_discrete_map={'No': '#7DD3FC', 'Yes': '#A78BFA'},
                     orientation='h'
                 )
                 fig_pm.update_layout(
@@ -417,7 +417,7 @@ if menu == "📊 Executive Dashboard":
                     barmode='group',
                     title=title_lbl,
                     labels={'percentage': 'Percentage (%)', col_name: 'Subscription Status'},
-                    color_discrete_map={'No': '#10B981', 'Yes': '#EF4444'}
+                    color_discrete_map={'No': '#7DD3FC', 'Yes': '#A78BFA'}
                 )
                 fig_srv.update_layout(
                     paper_bgcolor='rgba(0,0,0,0)',
