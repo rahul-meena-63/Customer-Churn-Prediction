@@ -1,4 +1,4 @@
- ## 📊 Customer Churn Analysis & Prediction Dashboard
+ ##  Customer Churn Analysis & Prediction Dashboard
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://customer-churn-prediction-dash.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-Data%20Analysis-blue)
