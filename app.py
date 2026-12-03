@@ -182,12 +182,12 @@ section[data-testid="stSidebar"] {
 # -------------------------------------------------------------
 @st.cache_data
 def load_cleaned_data():
-    csv_path = os.path.join(os.path.dirname(__file__), "data", "customer_churn_cleaned.csv")
+    csv_path = os.path.join(os.path.dirname(__file__), "Data", "customer_churn_cleaned.csv")
     df = pd.read_csv(csv_path)
     return df
 
 def run_query(query):
-    db_path = os.path.join(os.path.dirname(__file__), "data", "churn.db")
+    db_path = os.path.join(os.path.dirname(__file__), "Data", "churn.db")
     conn = sqlite3.connect(db_path)
     try:
         result_df = pd.read_sql_query(query, conn)
@@ -206,7 +206,7 @@ except Exception as e:
 
 # Load ML Model
 model_pipeline = None
-model_path = os.path.join(os.path.dirname(__file__), "model", "churn_prediction.pkl")
+model_path = os.path.join(os.path.dirname(__file__), "Model", "churn_prediction.pkl")
 if os.path.exists(model_path):
     try:
         with open(model_path, "rb") as f:
