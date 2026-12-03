@@ -6,7 +6,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
 ![Dashboard](https://img.shields.io/badge/Dashboard-Streamlit-red)
 
-**🚀 Live Interactive Dashboard:** [Open Customer Churn Dashboard](https://cusomer-churn-predictor.streamlit.app/)
+**🚀 Live Interactive Dashboard:** [Open Customer Churn Dashboard](https://customer-churn-prediction-dash.streamlit.app/)
 
 ---
 
@@ -215,7 +215,7 @@ All core files are listed below with clickable links for instant inspection:
 
 ## 🖥️ Interactive Streamlit Dashboard
 
-- **Live Application:** [Customer Churn Prediction Dashboard](https://cusomer-churn-predictor.streamlit.app/)
+- **Live Application:** [Customer Churn Prediction Dashboard](https://customer-churn-prediction-dash.streamlit.app/)
 - Built using Streamlit.
 - Brings the project's analysis and customer risk prediction functionality together in one web application.
 - Allows users to explore the project's churn analysis and use its customer risk prediction application.
@@ -270,7 +270,7 @@ streamlit run app.py
 
 - Or open the deployed dashboard:
 
-[https://cusomer-churn-predictor.streamlit.app/](https://cusomer-churn-predictor.streamlit.app/)
+[https://cusomer-churn-predictor.streamlit.app/](https://customer-churn-prediction-dash.streamlit.app/)
 
 ---
 
